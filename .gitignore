@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlartifacts/
+models/*.tmp
+data/raw/train.csv
+data/raw/later.csv
