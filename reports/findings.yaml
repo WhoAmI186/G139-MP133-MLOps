@@ -1,0 +1,53 @@
+group_id: G139
+problem_id: MP133
+data_issues:
+  leaking_column:
+    present: false
+    column: null
+  unit_mixup:
+    present: true
+    column: garden_area_m2
+    group_value: Tower B
+    factor: 10.764
+  sentinel_value:
+    present: true
+    column: leak_complaints
+    value: -999
+    count: 44
+  duplicate_rows:
+    present: true
+    count: 27
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+  target_typos:
+    present: true
+    count: 13
+  spelling_variants:
+    present: false
+    column: null
+    true_levels: null
+tracking:
+  experiment_name: mp133-water-demand
+  best_run_id: 773b8b02f61c44ef83c0d362267e7135
+  registered_model_name: mp133-water-model
+  champion_version: 2
+monitoring:
+  psi:
+    flats_occupied: 5.308082
+    temp_c: 0.015817
+    garden_area_m2: 0.016652
+    tank_level_morning_pct: 0.044311
+    leak_complaints: 0.090173
+    supply_hours: 0.06973
+  most_drifted_feature: flats_occupied
+  mae_by_group:
+    Tower A: 2474.1665
+    Tower B: 15391.1476
+    Tower C: 2441.3919
+  worst_served_group: Tower B
+  mae_v1_on_check: 8747.15
+  mae_v2_on_check: 5994.5238
+  decision: promote
