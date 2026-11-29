@@ -1,0 +1,24 @@
+data:
+  raw_train_path: "data/raw/train.csv"
+  raw_later_path: "data/raw/later.csv"
+  holdout_path: "data/raw/holdout_features.csv"
+
+cleaning:
+  tower_b_unit_factor: 10.764
+  sentinel_value: -999
+  target_typo_threshold: 100000
+  target_typo_factor: 10.0
+
+model:
+  experiment_name: "mp133-water-demand"
+  registered_model_name: "mp133-water-model"
+  random_state: 42
+  test_size: 0.2
+  later_retrain_split: 0.7
+  promotion_improvement_threshold: 0.10
+
+artifacts:
+  mlflow_tracking_uri: "sqlite:///mlflow.db"
+  champion_model_path: "models/model.joblib"
+  findings_path: "reports/findings.yaml"
+  predictions_path: "predictions/holdout_predictions.csv"
